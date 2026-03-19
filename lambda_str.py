@@ -19,7 +19,7 @@ for num in numbers:
     print(num)
 # using enumerate
     for i, num in enumerate(numbers):
-    print (num)
+     print(i,num)
 
     #Iterating Dictionary
     student = {"name": "Ram", "age": 20}
